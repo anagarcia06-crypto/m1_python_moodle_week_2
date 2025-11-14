@@ -95,8 +95,7 @@ def main():
             print("por favor elige una opcion correcta \n")
 
 main()
-# for i in :
-#     print(f" cliente {i[0]} \n valor {i[1]}")
+
 
 
 
